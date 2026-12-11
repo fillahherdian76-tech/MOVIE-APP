@@ -1,0 +1,14 @@
+{
+  "name": "movie-api",
+  "version": "1.0.0",
+  "description": "Latihan membuat website menampilkan data dari API movie",
+  "keywords": [],
+  "license": "ISC",
+  "author": "",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
+
